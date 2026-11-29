@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "success",
-  "generatedAt": "2026-11-28T07:39:58.300Z",
+  "generatedAt": "2026-11-29T07:17:02.390Z",
   "sourceManifestVersion": 1,
   "totals": {
     "domain": 1257,
@@ -603,7 +603,7 @@
         "name": "category-games",
         "policy": "游戏平台",
         "output": "rules/generated/shadowrocket/geosite/category-games.list",
-        "ruleCount": 1067
+        "ruleCount": 1068
       },
       {
         "id": "sr-geosite-cn",
