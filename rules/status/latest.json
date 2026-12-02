@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "success",
-  "generatedAt": "2026-11-29T07:17:02.390Z",
+  "generatedAt": "2026-12-02T02:09:46.272Z",
   "sourceManifestVersion": 1,
   "totals": {
     "domain": 1257,
@@ -589,7 +589,7 @@
         "name": "apple",
         "policy": "苹果服务",
         "output": "rules/generated/shadowrocket/geosite/apple.list",
-        "ruleCount": 1666
+        "ruleCount": 1671
       },
       {
         "id": "sr-geosite-steam-cn",
