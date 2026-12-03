@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "success",
-  "generatedAt": "2026-12-02T02:09:46.272Z",
+  "generatedAt": "2026-12-03T07:03:22.839Z",
   "sourceManifestVersion": 1,
   "totals": {
     "domain": 1257,
@@ -554,14 +554,14 @@
         "name": "category-ai-chat-!cn",
         "policy": "其他 AI 服务",
         "output": "rules/generated/shadowrocket/geosite/category-ai-chat-not-cn.list",
-        "ruleCount": 219
+        "ruleCount": 223
       },
       {
         "id": "sr-geosite-ai-not-cn",
         "name": "category-ai-!cn",
         "policy": "其他 AI 服务",
         "output": "rules/generated/shadowrocket/geosite/category-ai-not-cn.list",
-        "ruleCount": 219
+        "ruleCount": 223
       },
       {
         "id": "sr-geosite-bahamut",
@@ -603,7 +603,7 @@
         "name": "category-games",
         "policy": "游戏平台",
         "output": "rules/generated/shadowrocket/geosite/category-games.list",
-        "ruleCount": 1068
+        "ruleCount": 1081
       },
       {
         "id": "sr-geosite-cn",
