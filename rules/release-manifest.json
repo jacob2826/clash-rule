@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "releaseId": "0ae31ae771b2520243d998b73d19e8af39599e97158e126811e24cfe76d878d2",
+  "releaseId": "f0d948b147f93be8c1085fd122cfc4674afe9b4b0af3bf83cab82ddac4af5031",
   "files": [
     {
       "path": "AppleAI.list",
@@ -114,8 +114,8 @@
     },
     {
       "path": "rules/generated/openai-domain.txt",
-      "sha256": "0ac58a81cbb23ac5f70326878adb48a79e5fce45bf3316fb49a8d9b982bb492c",
-      "bytes": 683
+      "sha256": "f10db878327cb6bed5bee618202143b791680696e93150b80670a4959d227d69",
+      "bytes": 770
     },
     {
       "path": "rules/generated/shadowrocket/apple-ai.list",
@@ -169,13 +169,13 @@
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-chat-not-cn.list",
-      "sha256": "81f04a28b1577b53bfcc1e98632f27570192273d1bf161189f4198a2531c4301",
-      "bytes": 6941
+      "sha256": "9ca58004295b400b7bb9eaba65cfef0c0874485779bdea2da7ce3b4e58a022e4",
+      "bytes": 7066
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-not-cn.list",
-      "sha256": "c0337fe9ab7c34dfd1f215499d567ede085638b6b40191ae6e2b0f7ba895adba",
-      "bytes": 6936
+      "sha256": "fe7b78052a7eb6d799f9531d216292a1d825786d3f53273265a54a746892f51f",
+      "bytes": 7061
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-games.list",
@@ -224,8 +224,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/openai.list",
-      "sha256": "238a4c2a0a39e0c43cf58f32b15bfd40cd86e7b9dd2ba9de2397d2200a0dd1a7",
-      "bytes": 900
+      "sha256": "932281df4b4060df02f2d32c9188bc17a5cbb4a1c7941d40a4ff648fff02e8d8",
+      "bytes": 1025
     },
     {
       "path": "rules/generated/shadowrocket/telegram.list",
