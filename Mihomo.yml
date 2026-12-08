@@ -381,6 +381,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.yaml
 
 rules:
+  - PROCESS-NAME,PinnaceHost,DIRECT
   - RULE-SET,custom-direct,DIRECT
   - GEOSITE,private,DIRECT
   - RULE-SET,openai,OpenAI

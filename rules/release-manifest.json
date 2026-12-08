@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "releaseId": "f0d948b147f93be8c1085fd122cfc4674afe9b4b0af3bf83cab82ddac4af5031",
+  "releaseId": "eafac7780681102bacc2eccfe42e59fc7e05598931a5539a95128498a280f77d",
   "files": [
     {
       "path": "AppleAI.list",
@@ -9,8 +9,8 @@
     },
     {
       "path": "Mihomo.yml",
-      "sha256": "8e55c20e22cf98ead485974d6e01f47b6ceb0ed10cf74b2b441c7bcb75c5605a",
-      "bytes": 15748
+      "sha256": "119f1b4f6a29cc59b39709a8e967d4af2c0be6bb340c697d32b78757d4588dfb",
+      "bytes": 15784
     },
     {
       "path": "Shadowrocket.template.conf",
@@ -44,8 +44,8 @@
     },
     {
       "path": "mihomo_v2.yml",
-      "sha256": "f81f31c57ee044b8a4020efbb56703644508c2712b416d45d48dd35d8e8735c5",
-      "bytes": 16824
+      "sha256": "f5598f88b3b8f2241029ebafe5fd26e2c19ba1ca361d03e8e9c8117eae3304a6",
+      "bytes": 16860
     },
     {
       "path": "rules/generated/apple-ai-domain.txt",

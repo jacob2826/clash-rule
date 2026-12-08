@@ -387,6 +387,7 @@ rule-providers:
     path: ./providers/rules/v2/microsoft-domain.txt
     url: https://raw.githubusercontent.com/jacob2826/clash-rule/main/rules/generated/microsoft-domain.txt
 rules:
+  - PROCESS-NAME,PinnaceHost,DIRECT
   - RULE-SET,custom-direct-domain,DIRECT
   - DOMAIN-KEYWORD,oray,DIRECT
   - PROCESS-NAME,RustDesk,DIRECT
