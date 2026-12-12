@@ -2,7 +2,7 @@
 # Provider: gemini
 # Policy: Gemini
 # Behavior: domain
-# Rules: 50
+# Rules: 57
 
 +.ai.studio
 +.aicode.googleapis.com
@@ -11,6 +11,7 @@
 +.aistudio.google.com
 +.antigravity-unleash.goog
 +.antigravity.google
++.antigravity.google.com
 +.bard.google.com
 +.deepmind.com
 +.deepmind.google
@@ -39,10 +40,15 @@
 +.robinfrontend-pa.googleapis.com
 +.stitch.withgoogle.com
 ai.google.dev
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
@@ -53,4 +59,5 @@ geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com

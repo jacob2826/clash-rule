@@ -1,13 +1,13 @@
 # Optimized rule status
 
-Generated: 2026-12-10T14:22:14.700Z
+Generated: 2026-12-12T21:59:58.329Z
 
 | Provider | Policy | Domain | IP CIDR | Residual | Process | Total |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | custom-direct | DIRECT | 15 | 0 | 1 | 6 | 22 |
 | apple-ai | 其他 AI 服务 | 13 | 0 | 0 | 0 | 13 |
 | openai | OpenAI | 28 | 0 | 0 | 0 | 28 |
-| gemini | Gemini | 50 | 0 | 0 | 0 | 50 |
+| gemini | Gemini | 57 | 0 | 0 | 0 | 57 |
 | claude | Claude | 21 | 0 | 0 | 0 | 21 |
 | copilot | 其他 AI 服务 | 7 | 0 | 0 | 0 | 7 |
 | tiktok | TikTok | 40 | 0 | 0 | 0 | 40 |
@@ -19,7 +19,7 @@ Generated: 2026-12-10T14:22:14.700Z
 | bing | 微软Bing | 3 | 0 | 0 | 0 | 3 |
 | onedrive | 微软服务 | 16 | 0 | 0 | 0 | 16 |
 | microsoft | 微软服务 | 758 | 0 | 0 | 0 | 758 |
-| **Total** |  | **1261** | **160** | **1** | **6** | **1428** |
+| **Total** |  | **1268** | **160** | **1** | **6** | **1435** |
 
 ## MetaCubeX candidate differences
 
@@ -34,4 +34,4 @@ Generated: 2026-12-10T14:22:14.700Z
 - Template: `Shadowrocket.template.conf`
 - Provider lists: 15
 - GEOSITE lists: 10
-- Rules: 115183
+- Rules: 115206
