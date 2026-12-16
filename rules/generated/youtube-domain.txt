@@ -2,7 +2,7 @@
 # Provider: youtube
 # Policy: YouTube
 # Behavior: domain
-# Rules: 178
+# Rules: 179
 
 +.ads.youtube.com
 +.ggpht.cn
@@ -12,6 +12,7 @@
 +.withyoutube.com
 +.youtu.be
 +.youtube
++.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtube-ui.l.google.com
 +.youtube.ae

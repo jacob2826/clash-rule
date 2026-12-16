@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "releaseId": "badd132ce2a9a1a39991e3271bb21139ca8e50c9f8170b40814b99e3922a229a",
+  "releaseId": "7798dda9e6b277a42e86aefaf1c37c18b61647d968a757bfe8b48e357d5954a4",
   "files": [
     {
       "path": "AppleAI.list",
@@ -74,8 +74,8 @@
     },
     {
       "path": "rules/generated/gemini-domain.txt",
-      "sha256": "899557e036c3e6a26d5f75dfbb78d9cfd3510b11e71beed29085e4f45d2f6769",
-      "bytes": 1605
+      "sha256": "0baed7197996586f8517ce8a0799fbd6682679ea154e052baf4e890d20bfac43",
+      "bytes": 1612
     },
     {
       "path": "rules/generated/github-domain.txt",
@@ -144,8 +144,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/gemini.list",
-      "sha256": "218ee4bb98e0b84b2211a67858805aa987fd4eb1aeba042144daae267d9a99f9",
-      "bytes": 2158
+      "sha256": "a45c06fb2248916b42cde152fac1c467b3556d74ffd6372ad7cc8bb94f75f94f",
+      "bytes": 2177
     },
     {
       "path": "rules/generated/shadowrocket/geosite/apple-cn.list",
@@ -169,13 +169,13 @@
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-chat-not-cn.list",
-      "sha256": "7d5031cbfc74b92c8a839e20e00ed83285e91a90554daba63a926d6851197a73",
-      "bytes": 7425
+      "sha256": "ef777e95bae4cdd97deb70282517aea5e670b1d9f39cceaf7d9f83117db43a6d",
+      "bytes": 7474
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-not-cn.list",
-      "sha256": "8f7aa6df1c39fec347c321d3c8b418dd65a010939b703ae75e3d1300225dab2e",
-      "bytes": 7420
+      "sha256": "dcb66f2c398a60086b51bf3e394189dee199d8364f1ce62c5aaaabff2af17b2d",
+      "bytes": 7469
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-games.list",
@@ -239,8 +239,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/youtube.list",
-      "sha256": "dc1221ebf724bc31e1937d9b3f96a22717063dbd7d187fb4ca78c357bc39afcf",
-      "bytes": 4977
+      "sha256": "da9f10c8018757b99b7cfd189b72327f83ec38b53bd37deba8a657fdf2514b7f",
+      "bytes": 5013
     },
     {
       "path": "rules/generated/telegram-domain.txt",
@@ -259,8 +259,8 @@
     },
     {
       "path": "rules/generated/youtube-domain.txt",
-      "sha256": "812ded7ba70e87254afb37aeb342cbd1bb7f61adf4b70467267e670c883c8c64",
-      "bytes": 2867
+      "sha256": "43cf5278a44168305936a030264f363668261656415ea942d1a2b3d70340074d",
+      "bytes": 2891
     }
   ]
 }
