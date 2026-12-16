@@ -2,7 +2,7 @@
 # Provider: openai
 # Policy: OpenAI
 # Behavior: domain
-# Rules: 28
+# Rules: 29
 
 +.chat.com
 +.chatgpt.com
@@ -16,6 +16,7 @@
 +.openai.com
 +.openai.com.cdn.cloudflare.net
 +.openai.org
++.openaifoundation.org
 +.openaimerge.com
 +.searchgpt.com
 +.sora.com
