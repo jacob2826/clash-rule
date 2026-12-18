@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "releaseId": "a78b6dc0bf4d78b03ab96b15166889eb1e1d27357a66679b173307b061461239",
+  "releaseId": "2023454f8444545080c2ca579b392f972995298b9127b78d677263082815e723",
   "files": [
     {
       "path": "AppleAI.list",
@@ -154,8 +154,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/geosite/apple.list",
-      "sha256": "576ba8099e76b1113deb5a2d4a1b7064d6ee073a09fd95be2467afd5cbd4287e",
-      "bytes": 53544
+      "sha256": "46515271bb4634e0dedd1fbb33770cbac8537edeab7060f9df915ec8443605de",
+      "bytes": 53612
     },
     {
       "path": "rules/generated/shadowrocket/geosite/bahamut.list",
