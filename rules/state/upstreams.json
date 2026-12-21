@@ -216,9 +216,9 @@
       "ref": "meta",
       "path": "geo/geosite/microsoft.list",
       "behavior": "domain",
-      "etag": "\"f3ea67fa9099e743dee663a8385ea845e19763ab\"",
-      "githubSha": "f3ea67fa9099e743dee663a8385ea845e19763ab",
-      "sha256": "d172cb9fab7b1d6c967ea64afe7eccbe272da23f7063984589e25596139c7b38",
+      "etag": "\"75ae4edf306247035e9f8ef124e6ccd82c64e25c\"",
+      "githubSha": "75ae4edf306247035e9f8ef124e6ccd82c64e25c",
+      "sha256": "1d70bc6828c22652f1d1cbe4ca350474194aa49f2171f85d6c3ca8a80f1ebbdf",
       "bytes": 15856
     },
     "sr-geosite-private": {
@@ -238,10 +238,10 @@
       "ref": "meta",
       "path": "geo/geosite/category-ai-chat-!cn.list",
       "behavior": "domain",
-      "etag": "\"59a336117e3c4fdefc24e2aa2fd580309032901b\"",
-      "githubSha": "59a336117e3c4fdefc24e2aa2fd580309032901b",
-      "sha256": "2873e605c1ee07a186adf0b154b222941d41f1942769e26ed519622ea3b934c3",
-      "bytes": 4832
+      "etag": "\"398d47a44dc13d2a20ea1b28e30ab3e3e4dc3c75\"",
+      "githubSha": "398d47a44dc13d2a20ea1b28e30ab3e3e4dc3c75",
+      "sha256": "33d1b264b2ed7e30ba990fb353d4fe7265c7f2d8adab4d2cb7070cfcde9b62ad",
+      "bytes": 4843
     },
     "sr-geosite-ai-not-cn": {
       "type": "github",
@@ -249,10 +249,10 @@
       "ref": "meta",
       "path": "geo/geosite/category-ai-!cn.list",
       "behavior": "domain",
-      "etag": "\"59a336117e3c4fdefc24e2aa2fd580309032901b\"",
-      "githubSha": "59a336117e3c4fdefc24e2aa2fd580309032901b",
-      "sha256": "2873e605c1ee07a186adf0b154b222941d41f1942769e26ed519622ea3b934c3",
-      "bytes": 4832
+      "etag": "\"398d47a44dc13d2a20ea1b28e30ab3e3e4dc3c75\"",
+      "githubSha": "398d47a44dc13d2a20ea1b28e30ab3e3e4dc3c75",
+      "sha256": "33d1b264b2ed7e30ba990fb353d4fe7265c7f2d8adab4d2cb7070cfcde9b62ad",
+      "bytes": 4843
     },
     "sr-geosite-bahamut": {
       "type": "github",
@@ -293,9 +293,9 @@
       "ref": "meta",
       "path": "geo/geosite/apple.list",
       "behavior": "domain",
-      "etag": "\"b0a06da10346ba88b166e861fe471c0abef28642\"",
-      "githubSha": "b0a06da10346ba88b166e861fe471c0abef28642",
-      "sha256": "b1f79181b264c3bfe70ba4deb84a3f6b9717eb5ec79742d9ac8dfe1042067646",
+      "etag": "\"2af3861b6aa4c8be2dfd44c3165b41bcaa3c288d\"",
+      "githubSha": "2af3861b6aa4c8be2dfd44c3165b41bcaa3c288d",
+      "sha256": "0cdf759472996bd394b4152bd616a615f5783bb85f040a1432fadafa41b00da8",
       "bytes": 34738
     },
     "sr-geosite-steam-cn": {
@@ -315,10 +315,10 @@
       "ref": "meta",
       "path": "geo/geosite/category-games.list",
       "behavior": "domain",
-      "etag": "\"1e720b0837ea97db50050617b60e42df96e64ea6\"",
-      "githubSha": "1e720b0837ea97db50050617b60e42df96e64ea6",
-      "sha256": "accbb681ffde67f200e5c9f5d8451cdbb5509b2fea5ed51ca0719a13a6181a5f",
-      "bytes": 19469
+      "etag": "\"9bd087a4daa7b7bba997156931c33b143260b9d3\"",
+      "githubSha": "9bd087a4daa7b7bba997156931c33b143260b9d3",
+      "sha256": "8842e28cc9e593ed0c41f9c1705929f36b7dff59378623e0ec578b25b4fe0d65",
+      "bytes": 19888
     },
     "sr-geosite-cn": {
       "type": "github",
