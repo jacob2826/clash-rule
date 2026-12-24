@@ -2,7 +2,7 @@
 # Provider: github
 # Policy: 节点选择
 # Behavior: domain
-# Rules: 66
+# Rules: 64
 
 +.atom.io
 +.cafe.github.com
@@ -37,10 +37,8 @@
 +.opensource.guide
 +.repo.new
 +.thegithubshop.com
-copilot-proxy.githubusercontent.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
-copilot-workspace.githubnext.com
 copilotprodattachments.blob.core.windows.net
 github-api.arkoselabs.com
 github-cloud.s3.amazonaws.com

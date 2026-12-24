@@ -1,6 +1,6 @@
 # Optimized rule status
 
-Generated: 2026-12-21T05:27:12.374Z
+Generated: 2026-12-24T13:43:50.848Z
 
 | Provider | Policy | Domain | IP CIDR | Residual | Process | Total |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -15,11 +15,11 @@ Generated: 2026-12-21T05:27:12.374Z
 | youtube | YouTube | 179 | 0 | 0 | 0 | 179 |
 | netflix | Netflix | 24 | 122 | 0 | 0 | 146 |
 | google-fcm | 谷歌FCM | 21 | 26 | 0 | 0 | 47 |
-| github | 节点选择 | 66 | 0 | 0 | 0 | 66 |
+| github | 节点选择 | 64 | 0 | 0 | 0 | 64 |
 | bing | 微软Bing | 3 | 0 | 0 | 0 | 3 |
-| onedrive | 微软服务 | 16 | 0 | 0 | 0 | 16 |
-| microsoft | 微软服务 | 758 | 0 | 0 | 0 | 758 |
-| **Total** |  | **1271** | **160** | **1** | **6** | **1438** |
+| onedrive | 微软服务 | 11 | 0 | 0 | 0 | 11 |
+| microsoft | 微软服务 | 713 | 0 | 0 | 0 | 713 |
+| **Total** |  | **1219** | **160** | **1** | **6** | **1386** |
 
 ## MetaCubeX candidate differences
 
@@ -34,4 +34,4 @@ Generated: 2026-12-21T05:27:12.374Z
 - Template: `Shadowrocket.template.conf`
 - Provider lists: 15
 - GEOSITE lists: 10
-- Rules: 115259
+- Rules: 113827

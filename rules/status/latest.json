@@ -1,14 +1,14 @@
 {
   "version": 1,
   "status": "success",
-  "generatedAt": "2026-12-21T05:27:12.374Z",
+  "generatedAt": "2026-12-24T13:43:50.848Z",
   "sourceManifestVersion": 1,
   "totals": {
-    "domain": 1271,
+    "domain": 1219,
     "ipcidr": 160,
     "residual": 1,
     "process": 6,
-    "all": 1438
+    "all": 1386
   },
   "providers": [
     {
@@ -397,25 +397,25 @@
       "id": "github",
       "policy": "节点选择",
       "baseCounts": {
-        "domain": 66,
+        "domain": 64,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 66
+        "all": 64
       },
       "outputCounts": {
-        "domain": 66,
+        "domain": 64,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 66
+        "all": 64
       },
       "outputs": {
         "domain": "rules/generated/github-domain.txt"
       },
       "inlineRules": {},
       "shadowrocketOutput": "rules/generated/shadowrocket/github.list",
-      "shadowrocketRuleCount": 66,
+      "shadowrocketRuleCount": 64,
       "shadowrocketSkippedProcessCount": 0,
       "candidates": []
     },
@@ -461,11 +461,11 @@
           },
           "addedSample": {
             "domain": [
-              "location.microsoft.com",
               "+.bing",
-              "+.flipwithsurface.com",
-              "+.microsoftpartnersolutions.com",
+              "+.bing.com.cn",
+              "+.bing.net",
               "+.bing123.com",
+              "+.bingads.com",
               "+.bingagencyawards.com",
               "+.bingapis.com",
               "+.bingapistatistics.com",
@@ -489,25 +489,25 @@
       "id": "onedrive",
       "policy": "微软服务",
       "baseCounts": {
-        "domain": 16,
+        "domain": 11,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 16
+        "all": 11
       },
       "outputCounts": {
-        "domain": 16,
+        "domain": 11,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 16
+        "all": 11
       },
       "outputs": {
         "domain": "rules/generated/onedrive-domain.txt"
       },
       "inlineRules": {},
       "shadowrocketOutput": "rules/generated/shadowrocket/onedrive.list",
-      "shadowrocketRuleCount": 16,
+      "shadowrocketRuleCount": 11,
       "shadowrocketSkippedProcessCount": 0,
       "candidates": []
     },
@@ -515,25 +515,25 @@
       "id": "microsoft",
       "policy": "微软服务",
       "baseCounts": {
-        "domain": 758,
+        "domain": 713,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 758
+        "all": 713
       },
       "outputCounts": {
-        "domain": 758,
+        "domain": 713,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 758
+        "all": 713
       },
       "outputs": {
         "domain": "rules/generated/microsoft-domain.txt"
       },
       "inlineRules": {},
       "shadowrocketOutput": "rules/generated/shadowrocket/microsoft.list",
-      "shadowrocketRuleCount": 758,
+      "shadowrocketRuleCount": 713,
       "shadowrocketSkippedProcessCount": 0,
       "candidates": []
     }
@@ -589,28 +589,28 @@
         "name": "apple",
         "policy": "苹果服务",
         "output": "rules/generated/shadowrocket/geosite/apple.list",
-        "ruleCount": 1673
+        "ruleCount": 1668
       },
       {
         "id": "sr-geosite-steam-cn",
         "name": "steam@cn",
         "policy": "DIRECT",
         "output": "rules/generated/shadowrocket/geosite/steam-at-cn.list",
-        "ruleCount": 19
+        "ruleCount": 17
       },
       {
         "id": "sr-geosite-games",
         "name": "category-games",
         "policy": "游戏平台",
         "output": "rules/generated/shadowrocket/geosite/category-games.list",
-        "ruleCount": 1103
+        "ruleCount": 1216
       },
       {
         "id": "sr-geosite-cn",
         "name": "cn",
         "policy": "DIRECT",
         "output": "rules/generated/shadowrocket/geosite/cn.list",
-        "ruleCount": 110177
+        "ruleCount": 108691
       }
     ]
   }
