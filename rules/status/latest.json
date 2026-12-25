@@ -1,14 +1,14 @@
 {
   "version": 1,
   "status": "success",
-  "generatedAt": "2026-12-24T13:43:50.848Z",
+  "generatedAt": "2026-12-25T05:52:42.805Z",
   "sourceManifestVersion": 1,
   "totals": {
-    "domain": 1219,
+    "domain": 1222,
     "ipcidr": 160,
     "residual": 1,
     "process": 6,
-    "all": 1386
+    "all": 1389
   },
   "providers": [
     {
@@ -143,25 +143,25 @@
       "id": "gemini",
       "policy": "Gemini",
       "baseCounts": {
-        "domain": 58,
+        "domain": 61,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 58
+        "all": 61
       },
       "outputCounts": {
-        "domain": 58,
+        "domain": 61,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 58
+        "all": 61
       },
       "outputs": {
         "domain": "rules/generated/gemini-domain.txt"
       },
       "inlineRules": {},
       "shadowrocketOutput": "rules/generated/shadowrocket/gemini.list",
-      "shadowrocketRuleCount": 58,
+      "shadowrocketRuleCount": 61,
       "shadowrocketSkippedProcessCount": 0,
       "candidates": []
     },
@@ -554,14 +554,14 @@
         "name": "category-ai-chat-!cn",
         "policy": "其他 AI 服务",
         "output": "rules/generated/shadowrocket/geosite/category-ai-chat-not-cn.list",
-        "ruleCount": 250
+        "ruleCount": 253
       },
       {
         "id": "sr-geosite-ai-not-cn",
         "name": "category-ai-!cn",
         "policy": "其他 AI 服务",
         "output": "rules/generated/shadowrocket/geosite/category-ai-not-cn.list",
-        "ruleCount": 250
+        "ruleCount": 253
       },
       {
         "id": "sr-geosite-bahamut",
@@ -610,7 +610,7 @@
         "name": "cn",
         "policy": "DIRECT",
         "output": "rules/generated/shadowrocket/geosite/cn.list",
-        "ruleCount": 108691
+        "ruleCount": 108629
       }
     ]
   }

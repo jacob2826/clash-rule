@@ -51,10 +51,10 @@
       "ref": "meta",
       "path": "geo/geosite/google-gemini.list",
       "behavior": "domain",
-      "etag": "\"ab0ffced8fda131ba3a4628c7c219fc05c4b9e2f\"",
-      "githubSha": "ab0ffced8fda131ba3a4628c7c219fc05c4b9e2f",
-      "sha256": "eaf1ee894e230e05c8a4287a667364b8aba5c6985a84b754486ca73e6c7664cb",
-      "bytes": 1491
+      "etag": "\"cfbb7f2356ce9c2ffa5be892ab6ab8354df61539\"",
+      "githubSha": "cfbb7f2356ce9c2ffa5be892ab6ab8354df61539",
+      "sha256": "bb7fed38606b00fbdd305cf6aec591efa9674dabef594ea591d8c7eca461f866",
+      "bytes": 1579
     },
     "meta-anthropic": {
       "type": "github",
@@ -238,10 +238,10 @@
       "ref": "meta",
       "path": "geo/geosite/category-ai-chat-!cn.list",
       "behavior": "domain",
-      "etag": "\"748210d81d4e17f29625755911e591647ec3e591\"",
-      "githubSha": "748210d81d4e17f29625755911e591647ec3e591",
-      "sha256": "73a8ffebde93660a0f39623ccb7226001ea90637c7e20899a811126c7ee0534a",
-      "bytes": 4843
+      "etag": "\"915764e7b087f75ee1f43b927636d07001a3d73a\"",
+      "githubSha": "915764e7b087f75ee1f43b927636d07001a3d73a",
+      "sha256": "ac3d120373edd73fcb90e49b564b7e8038d1ccbe32f51232c3d277e505f9d253",
+      "bytes": 4931
     },
     "sr-geosite-ai-not-cn": {
       "type": "github",
@@ -249,10 +249,10 @@
       "ref": "meta",
       "path": "geo/geosite/category-ai-!cn.list",
       "behavior": "domain",
-      "etag": "\"748210d81d4e17f29625755911e591647ec3e591\"",
-      "githubSha": "748210d81d4e17f29625755911e591647ec3e591",
-      "sha256": "73a8ffebde93660a0f39623ccb7226001ea90637c7e20899a811126c7ee0534a",
-      "bytes": 4843
+      "etag": "\"915764e7b087f75ee1f43b927636d07001a3d73a\"",
+      "githubSha": "915764e7b087f75ee1f43b927636d07001a3d73a",
+      "sha256": "ac3d120373edd73fcb90e49b564b7e8038d1ccbe32f51232c3d277e505f9d253",
+      "bytes": 4931
     },
     "sr-geosite-bahamut": {
       "type": "github",
@@ -326,10 +326,10 @@
       "ref": "meta",
       "path": "geo/geosite/cn.list",
       "behavior": "domain",
-      "etag": "\"1847a1e712882e068a3ca67f560eb72a69be437c\"",
-      "githubSha": "1847a1e712882e068a3ca67f560eb72a69be437c",
-      "sha256": "6a5ef1c478f261ceb67ee75586ce904f35ff6940702b535c8d2d5b2aab998f0d",
-      "bytes": 1587567
+      "etag": "\"1843e21876a8b127a54c53e83d7e1cd50d74a4fe\"",
+      "githubSha": "1843e21876a8b127a54c53e83d7e1cd50d74a4fe",
+      "sha256": "66eee01db8fc6e745be0ae2a68baaf0fdea6f6b5163e9d8992aae48be105a7d2",
+      "bytes": 1586617
     }
   }
 }

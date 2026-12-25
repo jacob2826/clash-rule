@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "releaseId": "28d5e951b04685f4bfd9647caf303741e7ea061ef145ae92246e5dfc85aef683",
+  "releaseId": "961981293bd11905f46d561285eafac1cdd729469862213c3a3bc039e19bd22d",
   "files": [
     {
       "path": "AppleAI.list",
@@ -74,8 +74,8 @@
     },
     {
       "path": "rules/generated/gemini-domain.txt",
-      "sha256": "0baed7197996586f8517ce8a0799fbd6682679ea154e052baf4e890d20bfac43",
-      "bytes": 1612
+      "sha256": "89e41d404c2407e65ebf2c27c3b32b87ab8555d7c4feee4c7363eae8ac3d20ab",
+      "bytes": 1700
     },
     {
       "path": "rules/generated/github-domain.txt",
@@ -144,8 +144,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/gemini.list",
-      "sha256": "a45c06fb2248916b42cde152fac1c467b3556d74ffd6372ad7cc8bb94f75f94f",
-      "bytes": 2177
+      "sha256": "8dc81bd6bfcf7f3e24ae45ddc04ae112613b8899075e04dd2cdf886436ddf90d",
+      "bytes": 2256
     },
     {
       "path": "rules/generated/shadowrocket/geosite/apple-cn.list",
@@ -169,13 +169,13 @@
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-chat-not-cn.list",
-      "sha256": "de435211831d7b8e5acf23051723af153744bf8ead3ef5acf83dc9689f919c88",
-      "bytes": 7751
+      "sha256": "303c49454e1b96e0910545bfdf1034ec7ab8ab3b7a117dbe0777f9ab640f72dc",
+      "bytes": 7830
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-not-cn.list",
-      "sha256": "9ba1471ff6f06e06b1861fb3a7d615c06ff8e68436d60b5438bdcc49e49ec705",
-      "bytes": 7746
+      "sha256": "daa427263d140896aeb48ffecc4cf5528528addea714d15bd1948a9f57738a4c",
+      "bytes": 7825
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-games.list",
@@ -184,8 +184,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/geosite/cn.list",
-      "sha256": "56b83b95af1d1daa7d7ceed1c95c91461bccb9d386c1ca4d0986f7e2651fd4d5",
-      "bytes": 2890971
+      "sha256": "532dcb3e8792be02ee8fb8a19e3e3ce4309d2e53803d0d6d706289f58e052af8",
+      "bytes": 2889277
     },
     {
       "path": "rules/generated/shadowrocket/geosite/private.list",
