@@ -2,7 +2,7 @@
 # Provider: telegram
 # Policy: Telegram
 # Behavior: domain
-# Rules: 21
+# Rules: 22
 
 +.cdn-telegram.org
 +.comments.app
@@ -10,6 +10,7 @@
 +.fragment.com
 +.graph.org
 +.quiz.directory
++.stel.com
 +.t.me
 +.tdesktop.com
 +.telega.one

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "releaseId": "961981293bd11905f46d561285eafac1cdd729469862213c3a3bc039e19bd22d",
+  "releaseId": "5491dcc8eea17cdbfcbc1da754e4c4e6fd40844ce2c33cb29ecd98d2e76ceafb",
   "files": [
     {
       "path": "AppleAI.list",
@@ -74,13 +74,13 @@
     },
     {
       "path": "rules/generated/gemini-domain.txt",
-      "sha256": "89e41d404c2407e65ebf2c27c3b32b87ab8555d7c4feee4c7363eae8ac3d20ab",
-      "bytes": 1700
+      "sha256": "3c5e18ac32b12e64a4653c280303bd2846a86ab64d8575bc4ed9efd1ba1cf953",
+      "bytes": 1742
     },
     {
       "path": "rules/generated/github-domain.txt",
-      "sha256": "08d33f72dbc757c589097795287b38867d8750744e4cdceec90382b1bb794562",
-      "bytes": 2051
+      "sha256": "6a2ed806a96d3901eb80a94c29184409f97683488d915379b77bef357e6bfd19",
+      "bytes": 1181
     },
     {
       "path": "rules/generated/google-fcm-domain.txt",
@@ -144,8 +144,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/gemini.list",
-      "sha256": "8dc81bd6bfcf7f3e24ae45ddc04ae112613b8899075e04dd2cdf886436ddf90d",
-      "bytes": 2256
+      "sha256": "5eab4165ccf6b4997bef951b2d3f340bb96ba1880fa999414a77c6c3418cb347",
+      "bytes": 2317
     },
     {
       "path": "rules/generated/shadowrocket/geosite/apple-cn.list",
@@ -154,8 +154,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/geosite/apple.list",
-      "sha256": "3f6f7faa56a709184ad187c7f97e635e7d2db07e0ffe7952055b174d7050bc96",
-      "bytes": 53458
+      "sha256": "d3d9360221c49a9ff4a012d3cc11e328c277354348fab49b77ba01b968729159",
+      "bytes": 53494
     },
     {
       "path": "rules/generated/shadowrocket/geosite/bahamut.list",
@@ -169,13 +169,13 @@
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-chat-not-cn.list",
-      "sha256": "303c49454e1b96e0910545bfdf1034ec7ab8ab3b7a117dbe0777f9ab640f72dc",
-      "bytes": 7830
+      "sha256": "4e4ddf8ab66669847e2e52984f16d70f76905d8f3d88fa8ebf97b09d7e3a62e0",
+      "bytes": 7891
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-not-cn.list",
-      "sha256": "daa427263d140896aeb48ffecc4cf5528528addea714d15bd1948a9f57738a4c",
-      "bytes": 7825
+      "sha256": "11339c9735620552c1ea1023ed21fc0c1e7bb2125a2a1c51f7c7774aa4fc1299",
+      "bytes": 7886
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-games.list",
@@ -199,8 +199,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/github.list",
-      "sha256": "a5a9daf3bd2ac90f8754fb2386cf9a568af8e175e2da4654cbe5826bae8750d8",
-      "bytes": 2643
+      "sha256": "5d6e3e5b730eb0c1c77ef81617ff3dc8efb342e731ef87a6f5367ad9691160ef",
+      "bytes": 1633
     },
     {
       "path": "rules/generated/shadowrocket/google-fcm.list",
@@ -229,8 +229,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/telegram.list",
-      "sha256": "c603e905f1041e6207cba850bd4cf3d2397b34418d0a68eb7101e0a766012b5f",
-      "bytes": 1074
+      "sha256": "61d952c491e451f658182bb0d834a1d897331f2590a0a3cdb3e943b7376d8b83",
+      "bytes": 1097
     },
     {
       "path": "rules/generated/shadowrocket/tiktok.list",
@@ -239,13 +239,13 @@
     },
     {
       "path": "rules/generated/shadowrocket/youtube.list",
-      "sha256": "da9f10c8018757b99b7cfd189b72327f83ec38b53bd37deba8a657fdf2514b7f",
-      "bytes": 5013
+      "sha256": "6c593a86411facbb037f368390126b95cbf3d3c70bfa3db9fda1d99b090d7507",
+      "bytes": 5399
     },
     {
       "path": "rules/generated/telegram-domain.txt",
-      "sha256": "a1a9d0a03297ee6359f2c1f0b6e2593188e69bc9e556ccfa6e9e186223e0537b",
-      "bytes": 418
+      "sha256": "580d07d4616dd6f4b5b09223d4c7c2fbfd511a1a81c67db83e28b310f8ebddf4",
+      "bytes": 429
     },
     {
       "path": "rules/generated/telegram-ipcidr.txt",
@@ -259,8 +259,8 @@
     },
     {
       "path": "rules/generated/youtube-domain.txt",
-      "sha256": "43cf5278a44168305936a030264f363668261656415ea942d1a2b3d70340074d",
-      "bytes": 2891
+      "sha256": "a4ae24ecc1178844c19ef8da079a96f44fc60d00a76f84f499d32b5c18adf42a",
+      "bytes": 3127
     }
   ]
 }

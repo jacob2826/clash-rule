@@ -1,25 +1,25 @@
 # Optimized rule status
 
-Generated: 2026-12-25T05:52:42.805Z
+Generated: 2026-12-29T14:55:30.370Z
 
 | Provider | Policy | Domain | IP CIDR | Residual | Process | Total |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | custom-direct | DIRECT | 15 | 0 | 1 | 6 | 22 |
 | apple-ai | 其他 AI 服务 | 13 | 0 | 0 | 0 | 13 |
 | openai | OpenAI | 29 | 0 | 0 | 0 | 29 |
-| gemini | Gemini | 61 | 0 | 0 | 0 | 61 |
+| gemini | Gemini | 63 | 0 | 0 | 0 | 63 |
 | claude | Claude | 21 | 0 | 0 | 0 | 21 |
 | copilot | 其他 AI 服务 | 7 | 0 | 0 | 0 | 7 |
 | tiktok | TikTok | 40 | 0 | 0 | 0 | 40 |
-| telegram | Telegram | 21 | 12 | 0 | 0 | 33 |
-| youtube | YouTube | 179 | 0 | 0 | 0 | 179 |
+| telegram | Telegram | 22 | 12 | 0 | 0 | 34 |
+| youtube | YouTube | 194 | 0 | 0 | 0 | 194 |
 | netflix | Netflix | 24 | 122 | 0 | 0 | 146 |
 | google-fcm | 谷歌FCM | 21 | 26 | 0 | 0 | 47 |
-| github | 节点选择 | 64 | 0 | 0 | 0 | 64 |
+| github | 节点选择 | 44 | 0 | 0 | 0 | 44 |
 | bing | 微软Bing | 3 | 0 | 0 | 0 | 3 |
 | onedrive | 微软服务 | 11 | 0 | 0 | 0 | 11 |
 | microsoft | 微软服务 | 713 | 0 | 0 | 0 | 713 |
-| **Total** |  | **1222** | **160** | **1** | **6** | **1389** |
+| **Total** |  | **1220** | **160** | **1** | **6** | **1387** |
 
 ## MetaCubeX candidate differences
 
@@ -34,4 +34,4 @@ Generated: 2026-12-25T05:52:42.805Z
 - Template: `Shadowrocket.template.conf`
 - Provider lists: 15
 - GEOSITE lists: 10
-- Rules: 113774
+- Rules: 113777
