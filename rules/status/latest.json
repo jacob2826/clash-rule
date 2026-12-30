@@ -1,14 +1,14 @@
 {
   "version": 1,
   "status": "success",
-  "generatedAt": "2026-12-29T14:55:30.370Z",
+  "generatedAt": "2026-12-30T06:09:29.414Z",
   "sourceManifestVersion": 1,
   "totals": {
-    "domain": 1220,
+    "domain": 1226,
     "ipcidr": 160,
     "residual": 1,
     "process": 6,
-    "all": 1387
+    "all": 1393
   },
   "providers": [
     {
@@ -143,25 +143,25 @@
       "id": "gemini",
       "policy": "Gemini",
       "baseCounts": {
-        "domain": 63,
+        "domain": 64,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 63
+        "all": 64
       },
       "outputCounts": {
-        "domain": 63,
+        "domain": 64,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 63
+        "all": 64
       },
       "outputs": {
         "domain": "rules/generated/gemini-domain.txt"
       },
       "inlineRules": {},
       "shadowrocketOutput": "rules/generated/shadowrocket/gemini.list",
-      "shadowrocketRuleCount": 63,
+      "shadowrocketRuleCount": 64,
       "shadowrocketSkippedProcessCount": 0,
       "candidates": []
     },
@@ -221,25 +221,25 @@
       "id": "tiktok",
       "policy": "TikTok",
       "baseCounts": {
-        "domain": 40,
+        "domain": 44,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 40
+        "all": 44
       },
       "outputCounts": {
-        "domain": 40,
+        "domain": 44,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 40
+        "all": 44
       },
       "outputs": {
         "domain": "rules/generated/tiktok-domain.txt"
       },
       "inlineRules": {},
       "shadowrocketOutput": "rules/generated/shadowrocket/tiktok.list",
-      "shadowrocketRuleCount": 40,
+      "shadowrocketRuleCount": 44,
       "shadowrocketSkippedProcessCount": 0,
       "candidates": []
     },
@@ -515,25 +515,25 @@
       "id": "microsoft",
       "policy": "微软服务",
       "baseCounts": {
-        "domain": 713,
+        "domain": 714,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 713
+        "all": 714
       },
       "outputCounts": {
-        "domain": 713,
+        "domain": 714,
         "ipcidr": 0,
         "residual": 0,
         "process": 0,
-        "all": 713
+        "all": 714
       },
       "outputs": {
         "domain": "rules/generated/microsoft-domain.txt"
       },
       "inlineRules": {},
       "shadowrocketOutput": "rules/generated/shadowrocket/microsoft.list",
-      "shadowrocketRuleCount": 713,
+      "shadowrocketRuleCount": 714,
       "shadowrocketSkippedProcessCount": 0,
       "candidates": []
     }
@@ -554,14 +554,14 @@
         "name": "category-ai-chat-!cn",
         "policy": "其他 AI 服务",
         "output": "rules/generated/shadowrocket/geosite/category-ai-chat-not-cn.list",
-        "ruleCount": 255
+        "ruleCount": 256
       },
       {
         "id": "sr-geosite-ai-not-cn",
         "name": "category-ai-!cn",
         "policy": "其他 AI 服务",
         "output": "rules/generated/shadowrocket/geosite/category-ai-not-cn.list",
-        "ruleCount": 255
+        "ruleCount": 256
       },
       {
         "id": "sr-geosite-bahamut",
@@ -603,14 +603,14 @@
         "name": "category-games",
         "policy": "游戏平台",
         "output": "rules/generated/shadowrocket/geosite/category-games.list",
-        "ruleCount": 1216
+        "ruleCount": 1217
       },
       {
         "id": "sr-geosite-cn",
         "name": "cn",
         "policy": "DIRECT",
         "output": "rules/generated/shadowrocket/geosite/cn.list",
-        "ruleCount": 108629
+        "ruleCount": 108644
       }
     ]
   }

@@ -2,7 +2,7 @@
 # Provider: gemini
 # Policy: Gemini
 # Behavior: domain
-# Rules: 63
+# Rules: 64
 
 +.ai.dev
 +.ai.google.dev
@@ -22,6 +22,7 @@
 +.gemini.gstatic.com
 +.gemma.ai
 +.generativeai.google
++.google.ai
 +.jules.google
 +.jules.google.com
 +.labs.google

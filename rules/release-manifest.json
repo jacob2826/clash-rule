@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "releaseId": "5491dcc8eea17cdbfcbc1da754e4c4e6fd40844ce2c33cb29ecd98d2e76ceafb",
+  "releaseId": "04d7db9bd55397becd55f5ad6f1dbb490db48efdba3955734a86925b2fbfc275",
   "files": [
     {
       "path": "AppleAI.list",
@@ -74,8 +74,8 @@
     },
     {
       "path": "rules/generated/gemini-domain.txt",
-      "sha256": "3c5e18ac32b12e64a4653c280303bd2846a86ab64d8575bc4ed9efd1ba1cf953",
-      "bytes": 1742
+      "sha256": "6f7252731d6a7dca2ebef8f696a7bf5fe9e1bf801d144ef355b9862b02f8a7eb",
+      "bytes": 1754
     },
     {
       "path": "rules/generated/github-domain.txt",
@@ -94,8 +94,8 @@
     },
     {
       "path": "rules/generated/microsoft-domain.txt",
-      "sha256": "9f5bc835cf25daf1c5d265dd5078b85af62d10d501e7fd623185ec781a8adc7f",
-      "bytes": 14299
+      "sha256": "e1a182f84549320e78e031dbeb0010055247d4f8bcc86e563ab870319df27f60",
+      "bytes": 14279
     },
     {
       "path": "rules/generated/netflix-domain.txt",
@@ -144,8 +144,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/gemini.list",
-      "sha256": "5eab4165ccf6b4997bef951b2d3f340bb96ba1880fa999414a77c6c3418cb347",
-      "bytes": 2317
+      "sha256": "7084087733f79084087238f8857c070bbe07f85782f69459eaec2cb578107537",
+      "bytes": 2341
     },
     {
       "path": "rules/generated/shadowrocket/geosite/apple-cn.list",
@@ -169,23 +169,23 @@
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-chat-not-cn.list",
-      "sha256": "4e4ddf8ab66669847e2e52984f16d70f76905d8f3d88fa8ebf97b09d7e3a62e0",
-      "bytes": 7891
+      "sha256": "d436a6aab3fd1b3e44250a04a27b46d397381b926c27e3703d4687bfb0e89fde",
+      "bytes": 7915
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-ai-not-cn.list",
-      "sha256": "11339c9735620552c1ea1023ed21fc0c1e7bb2125a2a1c51f7c7774aa4fc1299",
-      "bytes": 7886
+      "sha256": "39a16e45e8f476c410ff3e6c72328614adc44d8b43e40f3a896501dc8c3bafdc",
+      "bytes": 7910
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-games.list",
-      "sha256": "3121bfd078bfc7b550fa8ec69f6539769e09a33e8ae37ef3dfee40b46bac1546",
-      "bytes": 35915
+      "sha256": "caeb716c8508f49c84751c78663bac76dfcfdd140732888bfad33ba00ffac0ed",
+      "bytes": 35943
     },
     {
       "path": "rules/generated/shadowrocket/geosite/cn.list",
-      "sha256": "532dcb3e8792be02ee8fb8a19e3e3ce4309d2e53803d0d6d706289f58e052af8",
-      "bytes": 2889277
+      "sha256": "67fa30bf4c9e82e14b80d9e25ae1a420ffda17bec4df3cc7f34f24f956c11eed",
+      "bytes": 2889691
     },
     {
       "path": "rules/generated/shadowrocket/geosite/private.list",
@@ -209,8 +209,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/microsoft.list",
-      "sha256": "3681c5d0c235f76a7a728ff458545f6aacd8e8a368b3c212c2dadd0fe7b7d166",
-      "bytes": 22469
+      "sha256": "5e0e443db17b98193eff162ba5ebcdbb17c7d69fe336f261a16bbb48cc9cee3b",
+      "bytes": 22471
     },
     {
       "path": "rules/generated/shadowrocket/netflix.list",
@@ -234,8 +234,8 @@
     },
     {
       "path": "rules/generated/shadowrocket/tiktok.list",
-      "sha256": "6653ae2db796b77d7a3e8a65c08652cc721078dd8e36df4dac0c274386445579",
-      "bytes": 1377
+      "sha256": "832b5b563c23a4c3824a3c497e798fd4dae6d0a4d427e19004d13efb2997fd45",
+      "bytes": 1509
     },
     {
       "path": "rules/generated/shadowrocket/youtube.list",
@@ -254,8 +254,8 @@
     },
     {
       "path": "rules/generated/tiktok-domain.txt",
-      "sha256": "2f40af828072dd19c8e4d53fec64467a422db375b09af90c659cf66d146862fd",
-      "bytes": 948
+      "sha256": "22219edf390d16caa3afb5abe7421d0eeee4e184cf700c25885e86064f5f273f",
+      "bytes": 1032
     },
     {
       "path": "rules/generated/youtube-domain.txt",

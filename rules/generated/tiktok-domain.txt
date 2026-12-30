@@ -2,8 +2,12 @@
 # Provider: tiktok
 # Policy: TikTok
 # Behavior: domain
-# Rules: 40
+# Rules: 44
 
++.ads-api.tiktok.com
++.ads-sg.tiktok.com
++.ads.tiktok.com
++.analytics-sg.tiktok.com
 +.analytics.tiktok.com
 +.bytedapm.com
 +.muscdn.com
