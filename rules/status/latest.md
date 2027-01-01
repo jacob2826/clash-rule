@@ -1,6 +1,6 @@
 # Optimized rule status
 
-Generated: 2026-12-31T06:08:15.213Z
+Generated: 2027-01-01T06:43:39.856Z
 
 | Provider | Policy | Domain | IP CIDR | Residual | Process | Total |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -34,4 +34,4 @@ Generated: 2026-12-31T06:08:15.213Z
 - Template: `Shadowrocket.template.conf`
 - Provider lists: 15
 - GEOSITE lists: 10
-- Rules: 113804
+- Rules: 113853

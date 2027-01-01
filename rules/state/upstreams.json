@@ -315,10 +315,10 @@
       "ref": "meta",
       "path": "geo/geosite/category-games.list",
       "behavior": "domain",
-      "etag": "\"2566baba6e06ecf3262b6f8de43712c5bec7c4cc\"",
-      "githubSha": "2566baba6e06ecf3262b6f8de43712c5bec7c4cc",
-      "sha256": "2e0a00728fdc4e6dee5621dda7e4bc3403f79a92458cac66d4fb48bca5cfe213",
-      "bytes": 21721
+      "etag": "\"56efaabbc7caa9abe3c2c238aee8b679daf8db43\"",
+      "githubSha": "56efaabbc7caa9abe3c2c238aee8b679daf8db43",
+      "sha256": "254fd6a67789bd70acc95ea225fa7806f36060bf5eb9562174ae746cd48bb332",
+      "bytes": 21749
     },
     "sr-geosite-cn": {
       "type": "github",
@@ -326,10 +326,10 @@
       "ref": "meta",
       "path": "geo/geosite/cn.list",
       "behavior": "domain",
-      "etag": "\"8ea6454db7d44e3aa6032b07ab1ed9f9cddbf3a8\"",
-      "githubSha": "8ea6454db7d44e3aa6032b07ab1ed9f9cddbf3a8",
-      "sha256": "5a2c20a89f707801122e17b77ac23136d2437d88914f6dd5f669b6a7009703a8",
-      "bytes": 1586851
+      "etag": "\"013990834ce325ccc647c1d5f9acfc99ec37b473\"",
+      "githubSha": "013990834ce325ccc647c1d5f9acfc99ec37b473",
+      "sha256": "409a3c3fe197ad6ef2907c97685bc4afe20b1dbfae418a8317744af927a5134a",
+      "bytes": 1587571
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "releaseId": "a3992119af701d2d4382eb00bcbe83fe96d3df8317969b5d45ab853e7ecbd3f6",
+  "releaseId": "89553801b85647d5673bdb6c1e57707c578ec5fc48caa8d032548fffcdc2401e",
   "files": [
     {
       "path": "AppleAI.list",
@@ -179,13 +179,13 @@
     },
     {
       "path": "rules/generated/shadowrocket/geosite/category-games.list",
-      "sha256": "a6a12a02d376b7e877d9924733617a402eca8a354eba6cc9c895cd838e71ecf4",
-      "bytes": 35971
+      "sha256": "c220d6ddf1ea8eae1f9e4026f7aa59743a7aba95b6ce5b861b5fb62a71b47881",
+      "bytes": 36023
     },
     {
       "path": "rules/generated/shadowrocket/geosite/cn.list",
-      "sha256": "67fa30bf4c9e82e14b80d9e25ae1a420ffda17bec4df3cc7f34f24f956c11eed",
-      "bytes": 2889691
+      "sha256": "d39063f28e71be3dd8062a0edad7b70f7a17be700b200493d27eaaa109fb3a6f",
+      "bytes": 2890975
     },
     {
       "path": "rules/generated/shadowrocket/geosite/private.list",
